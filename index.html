@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kapila Roofing Contractors | Queensburgh Professional Roofers</title>
+    <meta name="description" content="Trusted roofing contractors in Queensburgh. 24/7 Emergency repairs, waterproofing, and installations. Rated 5.0 Stars. Call 082 299 2607.">
+    
+    <!-- Google Fonts: Montserrat & Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* --- CSS VARIABLES --- */
+        :root {
+            --primary-navy: #0f172a;      /* Dark Slate */
+            --secondary-charcoal: #1e293b; /* Slightly lighter slate */
+            --accent-red: #b91c1c;        /* Deep Red */
+            --accent-red-hover: #991b1b;
+            --accent-gold: #fbbf24;       /* Amber Gold */
+            --text-white: #f8fafc;
+            --text-gray: #94a3b8;
+            --text-dark: #334155;
+            --bg-light: #f1f5f9;
+            --white: #ffffff;
+            --shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            --transition: all 0.3s ease;
+        }
+
+        /* --- RESET & BASE STYLES --- */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            color: var(--primary-navy);
+            line-height: 1.2;
+        }
+
+        a { text-decoration: none; color: inherit; transition: var(--transition); }
+        ul { list-style: none; }
+        img { max-width: 100%; display: block; }
+        
+        /* --- UTILITIES --- */
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        .section-padding { padding: 80px 0; }
+        .text-center { text-align: center; }
+        .text-accent { color: var(--accent-red); }
+        .bg-navy { background-color: var(--primary-navy); color: var(--text-white); }
+        .bg-white { background-color: var(--white); }
+        .hidden { display: none; }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            padding: 14px 32px;
+            border-radius: 50px;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            cursor: pointer;
+            border: none;
+            transition: var(--transition);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .btn-red {
+            background-color: var(--accent-red);
+            color: var(--white);
+        }
+        .btn-red:hover {
+            background-color: var(--accent-red-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 0 15px rgba(185, 28, 28, 0.5);
+        }
+
+        .btn-white {
+            background-color: var(--white);
+            color: var(--primary-navy);
+            border: 2px solid var(--white);
+        }
+        .btn-white:hover {
+            background-color: transparent;
+            color: var(--white);
+            border: 2px solid var(--white);
+        }
+
+        .btn-outline {
+            border: 2px solid var(--primary-navy);
+            color: var(--primary-navy);
+            background: transparent;
+        }
+        .btn-outline:hover {
+            background: var(--primary-navy);
+            color: var(--white);
+        }
+
+        /* --- HEADER --- */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            transition: 0.4s ease;
+            padding: 20px 0;
+            background: transparent;
+        }
+
+        header.scrolled {
+            background: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 15px 0;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--white);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .logo span { color: var(--accent-red); }
+
+        .nav-links { display: flex; gap: 30px; }
+        .nav-links a {
+            color: var(--white);
+            font-weight: 500;
+            font-size: 0.95rem;
+            position: relative;
+        }
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background-color: var(--accent-red);
+            transition: 0.3s;
+        }
+        .nav-links a:hover::after { width: 100%; }
+
+        .header-phone {
+            color: var(--accent-gold);
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .mobile-toggle { display: none; color: var(--white); font-size: 1.5rem; cursor: pointer; }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.7)), url('https://images.unsplash.com/photo-1632759145351-1d592919f522?q=80&w=1920&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed; /* Parallax */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--white);
+            padding-top: 80px;
+        }
+
+        .hero-content { max-width: 900px; padding: 20px; animation: fadeInUp 1s ease; }
+        
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            color: var(--white);
+            text-transform: uppercase;
+            letter-spacing: -1px;
+        }
+
+        .hero-sub {
+            font-size: 1.25rem;
+            margin-bottom: 40px;
+            color: #cbd5e1;
+            font-weight: 300;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 40px;
+        }
+
+        .trust-badges {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            font-size: 0.9rem;
+            color: #cbd5e1;
+            margin-top: 20px;
+        }
+        .trust-badges i { color: var(--accent-gold); margin-right: 5px; }
+
+        /* --- ABOUT PREVIEW --- */
+        .about-section { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
+        .about-img {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            position: relative;
+        }
+        .about-img::before {
+            content: '';
+            position: absolute;
+            top: -20px; left: -20px;
+            width: 100px; height: 100px;
+            border-top: 5px solid var(--accent-red);
+            border-left: 5px solid var(--accent-red);
+            z-index: -1;
+        }
+
+        /* --- SERVICES GRID --- */
+        .section-header { margin-bottom: 60px; text-align: center; }
+        .section-header h2 { font-size: 2.5rem; margin-bottom: 15px; }
+        .section-header p { color: var(--text-dark); max-width: 600px; margin: 0 auto; }
+        .divider { width: 60px; height: 4px; background: var(--accent-red); margin: 0 auto 20px; }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: var(--white);
+            padding: 40px 30px;
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border-bottom: 4px solid transparent;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            border-bottom: 4px solid var(--accent-red);
+        }
+
+        .service-icon {
+            font-size: 2.5rem;
+            color: var(--accent-red);
+            margin-bottom: 20px;
+            background: #fee2e2;
+            width: 70px;
+            height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+        }
+
+        .service-card h3 { margin-bottom: 15px; font-size: 1.25rem; }
+        .service-card p { font-size: 0.95rem; color: #64748b; margin-bottom: 20px; }
+
+        /* --- WHY CHOOSE US --- */
+        .why-us { background-color: var(--secondary-charcoal); color: var(--white); }
+        .why-us h2 { color: var(--white); }
+        .why-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
+        
+        .benefits-list li {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-size: 1.1rem;
+        }
+        .benefits-list i { color: var(--accent-gold); font-size: 1.2rem; }
+
+        /* --- PROJECTS GALLERY --- */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 15px;
+        }
+
+        .gallery-item {
+            position: relative;
+            height: 250px;
+            overflow: hidden;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(15, 23, 42, 0.8);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            transition: var(--transition);
+            color: var(--white);
+        }
+
+        .gallery-item:hover img { transform: scale(1.1); }
+        .gallery-item:hover .gallery-overlay { opacity: 1; }
+
+        /* --- REVIEWS --- */
+        .review-card {
+            background: #f8fafc;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+            text-align: center;
+        }
+        .stars { color: var(--accent-gold); margin-bottom: 15px; }
+        .review-text { font-style: italic; margin-bottom: 20px; font-size: 0.95rem; }
+        .reviewer { font-weight: 700; color: var(--primary-navy); }
+        .google-badge { display: inline-flex; align-items: center; gap: 10px; background: var(--white); padding: 10px 20px; border-radius: 50px; box-shadow: var(--shadow); margin-top: 40px; }
+
+        /* --- FAQ --- */
+        .accordion-item {
+            background: var(--white);
+            margin-bottom: 10px;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        .accordion-header {
+            padding: 20px;
+            background: var(--white);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            color: var(--primary-navy);
+        }
+        .accordion-content {
+            padding: 0 20px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+            background: #f8fafc;
+            color: #64748b;
+        }
+        .accordion-content p { padding: 20px 0; }
+        .accordion-item.active .accordion-content { max-height: 200px; }
+        .accordion-item.active .fa-chevron-down { transform: rotate(180deg); }
+
+        /* --- CONTACT --- */
+        .contact-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            background: var(--white);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+        
+        .contact-info {
+            background: var(--primary-navy);
+            color: var(--white);
+            padding: 50px;
+        }
+        .info-item { margin-bottom: 30px; display: flex; gap: 15px; }
+        .info-item i { color: var(--accent-red); font-size: 1.2rem; margin-top: 5px; }
+        
+        .contact-form { padding: 50px; }
+        .form-group { margin-bottom: 20px; }
+        .form-control {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            font-family: inherit;
+        }
+        .form-control:focus { outline: 2px solid var(--accent-red); border-color: transparent; }
+
+        /* --- FOOTER --- */
+        footer { background: #0b1120; color: #94a3b8; padding: 60px 0 20px; }
+        .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 40px; margin-bottom: 40px; }
+        .footer h4 { color: var(--white); margin-bottom: 20px; font-size: 1.2rem; }
+        .footer ul li { margin-bottom: 10px; }
+        .footer ul li a:hover { color: var(--accent-gold); }
+        .copyright { text-align: center; padding-top: 20px; border-top: 1px solid #1e293b; font-size: 0.9rem; }
+
+        /* --- FLOATING MOBILE CTA --- */
+        .float-cta {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: var(--accent-red);
+            color: var(--white);
+            width: 60px; height: 60px;
+            border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 1.5rem;
+            box-shadow: 0 4px 15px rgba(185, 28, 28, 0.4);
+            z-index: 999;
+            animation: pulse 2s infinite;
+        }
+
+        /* --- MODAL --- */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            left: 0; top: 0;
+            width: 100%; height: 100%;
+            background-color: rgba(0,0,0,0.7);
+            align-items: center; justify-content: center;
+        }
+        .modal-content {
+            background-color: #fff;
+            padding: 40px;
+            border-radius: 10px;
+            width: 90%; max-width: 500px;
+            position: relative;
+            animation: slideDown 0.3s ease;
+        }
+        .close-modal {
+            position: absolute; top: 15px; right: 20px;
+            font-size: 1.5rem; cursor: pointer; color: #aaa;
+        }
+
+        /* --- ANIMATIONS --- */
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(185, 28, 28, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(185, 28, 28, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(185, 28, 28, 0); }
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes slideDown {
+            from { transform: translateY(-50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 960px) {
+            .hero h1 { font-size: 2.5rem; }
+            .about-section, .why-grid, .contact-wrapper { grid-template-columns: 1fr; }
+            .mobile-toggle { display: block; }
+            .nav-links {
+                position: absolute; top: 100%; left: 0; width: 100%;
+                background: var(--primary-navy);
+                flex-direction: column;
+                align-items: center;
+                padding: 40px 0;
+                display: none;
+            }
+            .nav-links.active { display: flex; }
+            .header-phone { display: none; }
+            .hero-buttons { flex-direction: column; width: 100%; }
+            .btn { width: 100%; text-align: center; }
+            .contact-info, .contact-form { padding: 30px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAV BAR -->
+    <header id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-layer-group"></i> Kapila<span>Roofing</span>
+            </a>
+            
+            <nav>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div style="display: flex; align-items: center; gap: 15px;">
+                <a href="tel:0822992607" class="header-phone">
+                    <i class="fa-solid fa-phone"></i> 082 299 2607
+                </a>
+                <div class="mobile-toggle" onclick="toggleMenu()">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>24-Hour Professional Roofing Services in Queensburgh</h1>
+            <p class="hero-sub">Reliable. Honest. Built to Last. <br>The most trusted roofing team in KZN.</p>
+            
+            <div class="hero-buttons">
+                <button onclick="openModal()" class="btn btn-red">Get a Free Quote</button>
+                <a href="tel:0822992607" class="btn btn-white"><i class="fa-solid fa-phone"></i> Call 082 299 2607</a>
+            </div>
+
+            <div class="trust-badges">
+                <span><i class="fa-solid fa-star"></i> 5-Star Rated</span>
+                <span><i class="fa-solid fa-shield-halved"></i> Fully Insured</span>
+                <span><i class="fa-solid fa-bolt"></i> Emergency Service</span>
+                <span><i class="fa-solid fa-house"></i> Residential & Commercial</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT PREVIEW -->
+    <section id="about" class="section-padding bg-white">
+        <div class="container">
+            <div class="about-section">
+                <div>
+                    <h4 class="text-accent" style="margin-bottom: 10px;">WHO WE ARE</h4>
+                    <h2>Trusted Roofing Experts Led by Integrity</h2>
+                    <div style="width: 50px; height: 3px; background: var(--primary-navy); margin: 15px 0;"></div>
+                    <p style="margin-bottom: 15px;">Kapila Roofing Contractors is a trusted, 5-star rated roofing company based in Queensburgh. Led by Vinesh and a skilled team of roofing professionals, we deliver high-quality roofing solutions with precision, honesty, and attention to detail.</p>
+                    <p style="margin-bottom: 25px;">From minor roof repairs to complete replacements, our workmanship speaks for itself. Clean job sites, professional conduct, and reliable service are at the core of everything we do.</p>
+                    
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 30px;">
+                        <div><i class="fa-solid fa-check text-accent"></i> <strong>Integrity</strong></div>
+                        <div><i class="fa-solid fa-check text-accent"></i> <strong>Quality Craftsmanship</strong></div>
+                        <div><i class="fa-solid fa-check text-accent"></i> <strong>Reliability</strong></div>
+                        <div><i class="fa-solid fa-check text-accent"></i> <strong>Professionalism</strong></div>
+                    </div>
+
+                    <a href="#contact" class="btn btn-outline">Learn More About Us</a>
+                </div>
+                <div class="about-img">
+                    <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=1200" alt="Roofing Team Working">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="section-padding" style="background: #f8fafc;">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Premium Services</h2>
+                <div class="divider"></div>
+                <p>We provide comprehensive roofing solutions tailored to the Queensburgh climate.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-hammer"></i></div>
+                    <h3>Roof Installations</h3>
+                    <p>Complete residential and commercial roof installations using durable, weather-resistant materials designed to last decades.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                    <h3>Roof Repairs</h3>
+                    <p>Expert leak detection, broken tile replacement, flashing repairs, and sheet repairs. We stop water damage fast.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-droplet-slash"></i></div>
+                    <h3>Waterproofing</h3>
+                    <p>Advanced waterproofing systems (torch-on & liquid membrane) to protect flat roofs, balconies, and concrete slabs.</p>
+                </div>
+                <!-- Service 4 -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-broom"></i></div>
+                    <h3>Roof Maintenance</h3>
+                    <p>Preventative maintenance programs to clean gutters, clear debris, and extend your roof's lifespan significantly.</p>
+                </div>
+                <!-- Service 5 -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-truck-medical"></i></div>
+                    <h3>Emergency Roofing</h3>
+                    <p>Available 24/7 for storm damage and urgent leaks. When disaster strikes, our team is one call away.</p>
+                </div>
+                <!-- Service 6 -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+                    <h3>Roof Inspections</h3>
+                    <p>Professional assessments and honest condition reports for insurance claims, property sales, or peace of mind.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="section-padding why-us">
+        <div class="container">
+            <div class="why-grid">
+                <div>
+                    <h2>Why Queensburgh Trusts Kapila Roofing</h2>
+                    <p style="margin-bottom: 30px; color: #cbd5e1;">We don't just fix roofs; we build relationships. Our 5-star reputation is built on honesty.</p>
+                    <ul class="benefits-list">
+                        <li><i class="fa-solid fa-circle-check"></i> 5.0 Star Rated Service</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Honest & Transparent Pricing</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Clean & Neat Workmanship</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Experienced Roofing Team</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Fast Response Time</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Customer Satisfaction Guaranteed</li>
+                    </ul>
+                    <button onclick="openModal()" class="btn btn-red" style="margin-top: 30px;">Book a Free Inspection</button>
+                </div>
+                <div>
+                    <!-- Visual representation (can be an image or graphic) -->
+                     <img src="https://images.unsplash.com/photo-1623955986884-699741c305a4?q=80&w=1200" style="border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);" alt="Quality Roof Tiles">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS GALLERY -->
+    <section id="projects" class="section-padding bg-white">
+        <div class="container">
+            <div class="section-header">
+                <h2>Recent Projects</h2>
+                <div class="divider"></div>
+                <p>A glimpse into our quality workmanship.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1625723347040-0fdf78cf79f5?q=80&w=800" alt="Tiled Roof">
+                    <div class="gallery-overlay">
+                        <h4>Tiled Roof Replacement</h4>
+                        <p>Queensburgh</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1635424973307-e85df649f874?q=80&w=800" alt="Metal Roof">
+                    <div class="gallery-overlay">
+                        <h4>Metal Roof Installation</h4>
+                        <p>Pinetown</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1595846519845-68e298c2edd8?q=80&w=800" alt="Waterproofing">
+                    <div class="gallery-overlay">
+                        <h4>Waterproofing Project</h4>
+                        <p>Durban</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1534237710431-e2fc698436d0?q=80&w=800" alt="Residential Repair">
+                    <div class="gallery-overlay">
+                        <h4>Storm Damage Repair</h4>
+                        <p>Westville</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- REVIEWS SECTION -->
+    <section id="reviews" class="section-padding" style="background: #f1f5f9;">
+        <div class="container">
+            <div class="section-header">
+                <h2>What Our Clients Say</h2>
+                <div class="divider"></div>
+            </div>
+
+            <div class="services-grid">
+                <!-- Review 1 -->
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">"Kapila Roofing Contractors came highly recommended. Vinesh and his team were absolutely professional. Cleanliness and neatness of work was exemplary. Highly recommended."</p>
+                    <p class="reviewer">- Strini Soobben</p>
+                </div>
+                <!-- Review 2 -->
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">"Dealing with Vinesh made the process efficient and reliable. Professional workmanship throughout. Highly recommended."</p>
+                    <p class="reviewer">- Basil Moodley</p>
+                </div>
+                <!-- Review 3 -->
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">"Very reliable and honest. Would highly recommend this company."</p>
+                    <p class="reviewer">- MKA Advisory</p>
+                </div>
+            </div>
+
+            <div class="text-center">
+                <div class="google-badge">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg" width="24" alt="Google">
+                    <strong>5.0 Average Rating based on 6 Reviews</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="section-padding bg-white">
+        <div class="container" style="max-width: 800px;">
+            <div class="section-header">
+                <h2>Frequently Asked Questions</h2>
+            </div>
+            
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    Do you offer emergency roofing services?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="accordion-content">
+                    <p>Yes, we are open 24 hours a day to handle emergency leaks and storm damage repairs in Queensburgh and surrounding areas.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    Do you charge for quotes?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="accordion-content">
+                    <p>No, we provide free, no-obligation inspections and quotes. We believe in honest and transparent pricing.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    What areas do you service?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="accordion-content">
+                    <p>We proudly serve Queensburgh, Burlington Heights, Westville, Pinetown, Durban, and surrounding KwaZulu-Natal areas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section-padding" style="background: #e2e8f0;">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get Your Free Quote</h2>
+                <div class="divider"></div>
+                <p>Fill out the form below or give us a call today.</p>
+            </div>
+
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3 style="color:white; margin-bottom: 30px;">Contact Info</h3>
+                    
+                    <div class="info-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <strong>Address:</strong><br>
+                            39 Henley Rd, Burlington Heights,<br>Queensburgh, 4093
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <div>
+                            <strong>Phone:</strong><br>
+                            <a href="tel:0822992607">082 299 2607</a>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="fa-solid fa-clock"></i>
+                        <div>
+                            <strong>Hours:</strong><br>
+                            Open 24 Hours / 7 Days a Week
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 40px; height: 200px; border-radius: 10px; overflow: hidden;">
+                        <!-- Embedded Google Map -->
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3459.789123456789!2d30.9!3d-29.8!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjnCsDQ4JzAwLjAiUyAzMMKwNTQnMDAuMCJF!5e0!3m2!1sen!2sza!4v1600000000000!5m2!1sen!2sza" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <label>Full Name</label>
+                            <input type="text" class="form-control" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Phone Number</label>
+                            <input type="tel" class="form-control" placeholder="082 123 4567" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email Address</label>
+                            <input type="email" class="form-control" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Service Needed</label>
+                            <select class="form-control">
+                                <option>Roof Repair</option>
+                                <option>New Installation</option>
+                                <option>Waterproofing</option>
+                                <option>Emergency Service</option>
+                                <option>Inspection</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Message</label>
+                            <textarea class="form-control" rows="4" placeholder="Tell us about your roofing needs..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-red" style="width: 100%;">Request My Free Quote</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="#" class="logo" style="margin-bottom: 20px;">
+                        <i class="fa-solid fa-layer-group"></i> Kapila<span>Roofing</span>
+                    </a>
+                    <p style="font-size: 0.9rem;">To provide reliable, high-quality roofing solutions built on integrity and workmanship excellence.</p>
+                </div>
+                
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>Service Areas</h4>
+                    <ul>
+                        <li>Queensburgh</li>
+                        <li>Burlington Heights</li>
+                        <li>Westville</li>
+                        <li>Pinetown</li>
+                        <li>Durban</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fa-solid fa-phone text-accent"></i> 082 299 2607</li>
+                        <li><i class="fa-solid fa-location-dot text-accent"></i> 39 Henley Rd, Queensburgh</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2026 Kapila Roofing Contractors. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING MOBILE BUTTON -->
+    <a href="tel:0822992607" class="float-cta">
+        <i class="fa-solid fa-phone"></i>
+    </a>
+
+    <!-- QUOTE MODAL -->
+    <div id="quoteModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <h3 style="text-align: center; margin-bottom: 20px;">Quick Quote Request</h3>
+            <form>
+                <input type="text" class="form-control" placeholder="Name" style="margin-bottom: 15px;">
+                <input type="tel" class="form-control" placeholder="Phone Number" style="margin-bottom: 15px;">
+                <textarea class="form-control" rows="3" placeholder="How can we help?" style="margin-bottom: 15px;"></textarea>
+                <button class="btn btn-red" style="width: 100%;">Call Me Back</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        // Sticky Header Script
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            header.classList.toggle('scrolled', window.scrollY > 50);
+        });
+
+        // Mobile Menu Toggle
+        function toggleMenu() {
+            const navLinks = document.getElementById('nav-links');
+            navLinks.classList.toggle('active');
+        }
+
+        // Accordion Toggle
+        function toggleAccordion(element) {
+            const item = element.parentElement;
+            item.classList.toggle('active');
+        }
+
+        // Modal Scripts
+        function openModal() {
+            document.getElementById('quoteModal').style.display = 'flex';
+        }
+        function closeModal() {
+            document.getElementById('quoteModal').style.display = 'none';
+        }
+
+        // Close modal if clicking outside
+        window.onclick = function(event) {
+            const modal = document.getElementById('quoteModal');
+            if (event.target == modal) {
+                modal.style.display = "none";
+            }
+        }
+    </script>
+</body>
+</html>
